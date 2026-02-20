@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvI9U-ImGqO7fh6lVypwxZCbx0xSa-qLV_LA&s">
+</head>
+<body>
+    <div class="container">
+        <h1>Pokédex</h1>
+        
+        <div class="pokedex">
+            <div class="pokemon-info">
+                <img id="pokemonImage" src="" alt="Pokemon">
+                <div class="pokemon-details">
+                    <h2 id="pokemonName"></h2>
+                    <p id="pokemonId"></p>
+                    <div class="pokemon-types">
+                        <span id="pokemonType"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pokemon-stats">
+                <h3>Estadísticas</h3>
+                <div class="stats-container">
+                    <div class="stat">
+                        <div class="stat-header">
+                            <span class="stat-name">HP</span>
+                        </div>
+                        <span class="stat-value" id="hp">0</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="hpBar"></div>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-header">
+                            <span class="stat-name">Ataque</span>
+                        </div>
+                        <span class="stat-value" id="attack">0</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="attackBar"></div>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-header">
+                            <span class="stat-name">Defensa</span>
+                        </div>
+                        <span class="stat-value" id="defense">0</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="defenseBar"></div>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-header">
+                            <span class="stat-name">Sp. Ataque</span>
+                        </div>
+                        <span class="stat-value" id="spAtk">0</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="spAtkBar"></div>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-header">
+                            <span class="stat-name">Sp. Defensa</span>
+                        </div>
+                        <span class="stat-value" id="spDef">0</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="spDefBar"></div>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-header">
+                            <span class="stat-name">Velocidad</span>
+                        </div>
+                        <span class="stat-value" id="speed">0</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="speedBar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prevBtn" class="btn btn-prev">← Anterior</button>
+            <button id="randomBtn" class="btn btn-random">Aleatorio</button>
+            <button id="nextBtn" class="btn btn-next">Siguiente →</button>
+                        <input type="number" id="pokemonInput" placeholder="Número del Pokémon" min="1" max="1025">
+
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
